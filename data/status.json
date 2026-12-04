@@ -1,74 +1,74 @@
 {
-  "updated_at": "2026-12-03T12:08:18.019223+00:00",
+  "updated_at": "2026-12-04T08:05:15.169742+00:00",
   "services": {
     "google-ai-studio": {
-      "status": "green",
-      "latency": 0.24,
-      "code": 200
-    },
-    "groq": {
-      "status": "green",
-      "latency": 0.13,
-      "code": 200
-    },
-    "huggingface": {
-      "status": "green",
-      "latency": 0.19,
-      "code": 200
-    },
-    "openrouter": {
-      "status": "green",
-      "latency": 0.08,
-      "code": 200
-    },
-    "poe": {
       "status": "green",
       "latency": 0.46,
       "code": 200
     },
+    "groq": {
+      "status": "green",
+      "latency": 0.33,
+      "code": 200
+    },
+    "huggingface": {
+      "status": "green",
+      "latency": 0.25,
+      "code": 200
+    },
+    "openrouter": {
+      "status": "green",
+      "latency": 0.09,
+      "code": 200
+    },
+    "poe": {
+      "status": "green",
+      "latency": 0.51,
+      "code": 200
+    },
     "microsoft-copilot": {
       "status": "green",
-      "latency": 0.11,
+      "latency": 0.18,
       "code": 200
     },
     "kimi": {
-      "status": "yellow",
-      "latency": 3.18,
+      "status": "green",
+      "latency": 1.45,
       "code": 200
     },
     "doubao": {
       "status": "green",
-      "latency": 1.59,
+      "latency": 1.97,
       "code": 200
     },
     "tongyi": {
-      "status": "green",
-      "latency": 2.9,
+      "status": "yellow",
+      "latency": 3.56,
       "code": 200
     },
     "deepseek": {
       "status": "green",
-      "latency": 0.12,
+      "latency": 0.08,
       "code": 202
     },
     "zhipu": {
       "status": "green",
-      "latency": 0.9,
+      "latency": 0.92,
       "code": 200
     },
     "yiyan": {
       "status": "green",
-      "latency": 2.4,
+      "latency": 2.22,
       "code": 200
     },
     "xinghuo": {
       "status": "green",
-      "latency": 1.4,
+      "latency": 1.17,
       "code": 200
     },
     "yuanbao": {
       "status": "green",
-      "latency": 1.23,
+      "latency": 1.83,
       "code": 200
     }
   }
