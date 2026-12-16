@@ -1,44 +1,44 @@
 {
-  "updated_at": "2026-12-16T01:25:26.479857+00:00",
+  "updated_at": "2026-12-16T12:38:01.055772+00:00",
   "services": {
     "google-ai-studio": {
-      "status": "green",
-      "latency": 0.3,
-      "code": 200
-    },
-    "groq": {
-      "status": "green",
-      "latency": 0.34,
-      "code": 200
-    },
-    "huggingface": {
-      "status": "green",
-      "latency": 0.17,
-      "code": 200
-    },
-    "openrouter": {
-      "status": "green",
-      "latency": 0.1,
-      "code": 200
-    },
-    "poe": {
-      "status": "green",
-      "latency": 0.37,
-      "code": 200
-    },
-    "microsoft-copilot": {
       "status": "green",
       "latency": 0.22,
       "code": 200
     },
+    "groq": {
+      "status": "green",
+      "latency": 0.33,
+      "code": 200
+    },
+    "huggingface": {
+      "status": "green",
+      "latency": 0.21,
+      "code": 200
+    },
+    "openrouter": {
+      "status": "green",
+      "latency": 0.14,
+      "code": 200
+    },
+    "poe": {
+      "status": "green",
+      "latency": 0.42,
+      "code": 200
+    },
+    "microsoft-copilot": {
+      "status": "green",
+      "latency": 0.2,
+      "code": 200
+    },
     "kimi": {
       "status": "green",
-      "latency": 1.59,
+      "latency": 2.76,
       "code": 200
     },
     "doubao": {
       "status": "green",
-      "latency": 1.49,
+      "latency": 2.14,
       "code": 200
     },
     "tongyi": {
@@ -48,27 +48,27 @@
     },
     "deepseek": {
       "status": "green",
-      "latency": 0.1,
+      "latency": 0.21,
       "code": 202
     },
     "zhipu": {
       "status": "green",
-      "latency": 0.83,
+      "latency": 0.98,
       "code": 200
     },
     "yiyan": {
       "status": "green",
-      "latency": 2.66,
+      "latency": 2.84,
       "code": 200
     },
     "xinghuo": {
       "status": "green",
-      "latency": 1.66,
+      "latency": 1.19,
       "code": 200
     },
     "yuanbao": {
       "status": "green",
-      "latency": 1.17,
+      "latency": 2.03,
       "code": 200
     }
   }
