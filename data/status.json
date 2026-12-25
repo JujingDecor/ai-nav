@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25T06:42:06.499703+00:00",
+  "updated_at": "2026-12-25T14:24:33.690298+00:00",
   "services": {
     "google-ai-studio": {
       "status": "green",
-      "latency": 0.23,
+      "latency": 0.78,
       "code": 200
     },
     "groq": {
@@ -13,62 +13,62 @@
     },
     "huggingface": {
       "status": "green",
-      "latency": 0.13,
+      "latency": 0.18,
       "code": 200
     },
     "openrouter": {
       "status": "green",
-      "latency": 0.07,
+      "latency": 0.1,
       "code": 200
     },
     "poe": {
       "status": "green",
-      "latency": 0.21,
+      "latency": 0.37,
       "code": 200
     },
     "microsoft-copilot": {
       "status": "green",
-      "latency": 0.07,
+      "latency": 0.17,
       "code": 200
     },
     "kimi": {
-      "status": "yellow",
-      "latency": 3.61,
+      "status": "green",
+      "latency": 1.73,
       "code": 200
     },
     "doubao": {
       "status": "green",
-      "latency": 2.44,
+      "latency": 1.58,
       "code": 200
     },
     "tongyi": {
       "status": "yellow",
-      "latency": 5.45,
+      "latency": 4.7,
       "code": 200
     },
     "deepseek": {
       "status": "green",
-      "latency": 0.09,
+      "latency": 0.22,
       "code": 202
     },
     "zhipu": {
       "status": "green",
-      "latency": 0.7,
+      "latency": 1.25,
       "code": 200
     },
     "yiyan": {
       "status": "yellow",
-      "latency": 4.97,
+      "latency": 5.09,
       "code": 200
     },
     "xinghuo": {
       "status": "green",
-      "latency": 1.7,
+      "latency": 1.31,
       "code": 200
     },
     "yuanbao": {
       "status": "green",
-      "latency": 1.95,
+      "latency": 1.13,
       "code": 200
     }
   }
