@@ -1,74 +1,74 @@
 {
-  "updated_at": "2026-12-30T07:29:14.567463+00:00",
+  "updated_at": "2026-12-30T15:26:30.153101+00:00",
   "services": {
     "google-ai-studio": {
-      "status": "green",
-      "latency": 0.31,
-      "code": 200
-    },
-    "groq": {
-      "status": "green",
-      "latency": 0.23,
-      "code": 200
-    },
-    "huggingface": {
-      "status": "green",
-      "latency": 0.14,
-      "code": 200
-    },
-    "openrouter": {
-      "status": "green",
-      "latency": 0.08,
-      "code": 200
-    },
-    "poe": {
-      "status": "green",
-      "latency": 0.2,
-      "code": 200
-    },
-    "microsoft-copilot": {
       "status": "green",
       "latency": 0.28,
       "code": 200
     },
+    "groq": {
+      "status": "green",
+      "latency": 0.27,
+      "code": 200
+    },
+    "huggingface": {
+      "status": "green",
+      "latency": 0.16,
+      "code": 200
+    },
+    "openrouter": {
+      "status": "green",
+      "latency": 0.11,
+      "code": 200
+    },
+    "poe": {
+      "status": "green",
+      "latency": 0.27,
+      "code": 200
+    },
+    "microsoft-copilot": {
+      "status": "green",
+      "latency": 0.11,
+      "code": 200
+    },
     "kimi": {
       "status": "green",
-      "latency": 2.01,
+      "latency": 2.46,
       "code": 200
     },
     "doubao": {
       "status": "green",
-      "latency": 1.61,
+      "latency": 1.39,
       "code": 200
     },
     "tongyi": {
       "status": "yellow",
-      "latency": 5.52,
+      "latency": 4.41,
       "code": 200
     },
     "deepseek": {
       "status": "green",
-      "latency": 0.13,
+      "latency": 0.08,
       "code": 202
     },
     "zhipu": {
       "status": "green",
-      "latency": 0.82,
+      "latency": 0.79,
       "code": 200
     },
     "yiyan": {
       "status": "yellow",
-      "latency": 7.39,
+      "latency": 4.38,
       "code": 200
     },
     "xinghuo": {
       "status": "green",
-      "latency": 1.48,
+      "latency": 1.64,
       "code": 200
     },
     "yuanbao": {
       "status": "green",
-      "latency": 2.02,
+      "latency": 1.35,
       "code": 200
     }
   }
